@@ -23,13 +23,13 @@ The output is `dist/`. Validation checks internal links, language, canonical URL
 
 ## GitHub Pages
 
-The configured destination is `https://zakirzyanovrm.github.io`. No repository has been created or published by preparing this local project.
+The website is hosted at https://zakirzyanovrm.github.io. Its public source repository is https://github.com/zakirzyanovrm/zakirzyanovrm.github.io.
 
-When publication is authorized:
+Deployment configuration:
 
 1. Use the repository `zakirzyanovrm/zakirzyanovrm.github.io`.
 2. Push the project source on `main`, excluding everything ignored by `.gitignore`.
-3. In repository Settings > Pages, select GitHub Actions as the publishing source.
+3. In repository Settings > Pages, keep GitHub Actions as the publishing source. Do not select deployment from a branch: it can publish the repository README instead of the generated website.
 4. The included workflow builds, validates and deploys only `dist/`.
 5. After deployment, check the public HTML, PDF URLs, robots.txt and sitemap.xml. Later check individual paper titles in Google Scholar; indexing and citation counts are not guaranteed.
 
