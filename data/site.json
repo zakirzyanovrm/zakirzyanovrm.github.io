@@ -1,0 +1,21 @@
+{
+  "name": "Ruslan Zakirzyanov",
+  "site_url": "https://zakirzyanovrm.github.io",
+  "title": "Automated Engineering of Industrial Process Control Systems",
+  "description": "Research towards transforming unstructured RFQs into verified system architectures, bills of materials, and engineering documentation using AI and optimization.",
+  "affiliation": "NEXT Engineering LLC",
+  "location": "Kazan, Russia",
+  "email": "zr@nexteng.ru",
+  "orcid": "0009-0001-7665-4858",
+  "profiles": [
+    {"name": "ORCID", "url": "https://orcid.org/0009-0001-7665-4858", "description": "Researcher identifier"},
+    {"name": "Google Scholar", "url": "https://scholar.google.com/citations?user=AhZ9coAAAAAJ", "description": "Publications and citations"},
+    {"name": "arXiv", "url": "https://arxiv.org/a/zakirzyanov_r_1.html", "description": "Author manuscripts and preprints"},
+    {"name": "Scopus", "url": "https://www.scopus.com/authid/detail.uri?authorId=60140314700", "description": "Author ID 60140314700"},
+    {"name": "Web of Science", "url": "https://www.webofscience.com/wos/author/record/PFR-5278-2026", "description": "ResearcherID PFR-5278-2026"},
+    {"name": "eLIBRARY.RU", "url": "https://elibrary.ru/author_profile.asp?authorid=1292319", "description": "Russian Science Citation Index profile"},
+    {"name": "CoLab", "url": "https://colab.ws/researchers/R-3FB97-0FE2F-QG79A", "description": "Researcher profile"},
+    {"name": "Preprints.ru", "url": "https://preprints.ru/user/1402", "description": "Preprint author profile"},
+    {"name": "GitHub", "url": "https://github.com/zakirzyanovrm", "description": "GitHub profile"}
+  ]
+}

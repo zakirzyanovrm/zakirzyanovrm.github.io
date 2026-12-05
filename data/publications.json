@@ -1,0 +1,1467 @@
+[
+  {
+    "id": "2025-chemical-plant-modernization",
+    "source_ids": [
+      1
+    ],
+    "title": "Experience of Import Substitution of Automated Process Control Systems for Continuous Production in the Chemical Industry",
+    "title_kind": "translated",
+    "authors": [
+      "Ruslan M. Zakirzyanov",
+      "A. R. Latypov",
+      "A. I. Shpilev"
+    ],
+    "year": 2025,
+    "type": "journal",
+    "venue": "Automation in Industry",
+    "volume": null,
+    "issue": "12",
+    "pages": "43-48",
+    "doi": null,
+    "original_url": "https://avtprom.ru/article/opyt-importozameshcheniya-asutp-nepreryvnogo-proizvodstva-v-himicheskoy/",
+    "publication_status": "published",
+    "release": true,
+    "language": "ru",
+    "abstract": "Under sanctions restrictions and the need to ensure technological sovereignty, modernization of automated process control systems becomes an important task for the chemical industry. Replacing foreign solutions with Russian counterparts is particularly relevant. The paper describes practical experience in migrating a chemical production process control system to a domestically produced software and hardware complex, eliminating the architectural shortcomings of the previous system and improving the performance of the complex.",
+    "summary": "An industrial implementation account that supplies practical context for the architecture research. The authors explain how incomplete documentation and a restricted commissioning window shaped the replacement of a working chemical-plant control system. Its value lies in the connection between architecture decisions, commissioning work and subsequent operation, including the need to recover and verify requirements before design.",
+    "contributions": [
+      "Documents a staged replacement using REGUL R 500 and Alpha Platform for two sulfuric acid production lines.",
+      "Connects redundancy, open interfaces and modular application design with commissioning and maintenance experience."
+    ],
+    "limitations": [
+      "The evidence concerns one modernization project; reported production improvements are attributed to customer data."
+    ],
+    "topics": [
+      "requirements",
+      "verification"
+    ],
+    "citation_note": null,
+    "abstract_kind": "translated_from_russian",
+    "files": [
+      {
+        "file": "media/papers/source-1-ru.pdf",
+        "language": "ru",
+        "label": "Russian published version",
+        "license": "Shared by the author; see publication-specific rights",
+        "sha256": "e4b7cbb25217eb8c9c9b851e92c0a66cf911e7f57932c85943170e21b8466d9f",
+        "download_name": "paper.pdf"
+      }
+    ],
+    "source_link_label": "Publisher article",
+    "source_url_kind": "article"
+  },
+  {
+    "id": "2026-bio-inspired-hierarchical-design",
+    "source_ids": [
+      2,
+      3
+    ],
+    "title": "Bio-inspired metaheuristic optimization for hierarchical architecture design of industrial control systems",
+    "title_kind": "official",
+    "authors": [
+      "Ruslan M. Zakirzyanov"
+    ],
+    "year": 2026,
+    "type": "journal",
+    "venue": "Vestnik of Samara State Technical University. Technical Sciences Series",
+    "volume": "34",
+    "issue": "2",
+    "pages": "21-45",
+    "doi": "10.14498/tech.2026.2.2",
+    "original_url": "https://doi.org/10.14498/tech.2026.2.2",
+    "publication_status": "published",
+    "release": true,
+    "language": "en",
+    "abstract": "Automated process control systems (APCS) are widely used in modern industrial enterprises. They address three key objectives: ensuring the required quality of manufactured products, ensuring process safety for people and the environment, and reducing capital and operating costs. At large industrial enterprises, APCSs are typically geographically distributed and characterized by a large number of monitored parameters. Such systems often consist of several subsystems built using various technical means and serving different functional purposes. APCSs usually have a hierarchical structure consisting of several levels, where each level hosts commercially available technical devices with predetermined characteristics. This article examines the engineering problem of selecting an optimal software and hardware structure for a distributed process control system applied to a continuous process in the chemical industry. A formal formulation of the optimization problem is presented, in which the hierarchical structure of the system is represented as an acyclic graph. Optimization criteria and constraints are defined. A solution method based on a metaheuristic ant colony optimization algorithm, widely used for this class of problems, is proposed. A brief overview of the developed software tool used to solve a number of numerical examples is provided. The experimental results are discussed, along with parameter selection and possible algorithm modifications aimed at improving solution quality. Information on the verification of the control system implemented using the selected software and hardware structure is presented, and directions for further research are outlined.",
+    "summary": "The main journal treatment of the early architecture synthesis model. It connects a device catalogue and control-loop requirements to a constrained graph search, then examines numerical examples and a boiler measurement-system design. The resulting architecture is a reference for engineering assessment; the paper does not establish a general guarantee of global optimality.",
+    "contributions": [
+      "Formalizes catalogue-based hardware architecture selection as a constrained graph optimization problem.",
+      "Applies ant colony search to numerical examples and a 260-signal boiler measurement system."
+    ],
+    "limitations": [
+      "The search is approximate and depends on algorithm parameters and structural assumptions.",
+      "A wider comparison with exact and alternative metaheuristic methods is identified as further work."
+    ],
+    "topics": [
+      "optimization"
+    ],
+    "citation_note": "Please cite the original journal article. The English download is an author translation, not a separate journal publication.",
+    "publication_date": "2026-07-20",
+    "abstract_kind": "original_english",
+    "publication_language": "ru",
+    "external_fulltext_url": "https://arxiv.org/abs/2603.16617",
+    "arxiv_id": "2603.16617",
+    "files": [
+      {
+        "file": "media/papers/source-3-en.pdf",
+        "language": "en",
+        "label": "Author English translation",
+        "license": "CC BY 4.0 source; author English translation",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "download_name": "paper.pdf",
+        "sha256": "954f25fe9ca25345191286cf7c2fe5bb5856ea64436a767f4618d05dac412757"
+      },
+      {
+        "file": "media/papers/source-2-ru.pdf",
+        "language": "ru",
+        "label": "Russian published original",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "download_name": "original-ru.pdf",
+        "sha256": "d4568b0412ff6b7ad8c314fa3234a794859104d9c883794f0b163deccb66ed4d"
+      }
+    ],
+    "issn": "1991-8542"
+  },
+  {
+    "id": "2026-dynamic-model-verification",
+    "source_ids": [
+      4,
+      5
+    ],
+    "title": "Dynamic model-based verification of hardware architecture selection for a distributed industrial process control system in a chemical plant",
+    "title_kind": "official",
+    "authors": [
+      "Gennady L. Degtyarev",
+      "Ruslan M. Zakirzyanov"
+    ],
+    "year": 2026,
+    "type": "journal",
+    "venue": "Vestnik of Samara State Technical University. Technical Sciences Series",
+    "volume": "34",
+    "issue": "3",
+    "pages": "36-56",
+    "doi": "10.14498/tech.2026.3.3",
+    "original_url": "https://doi.org/10.14498/tech.2026.3.3",
+    "publication_status": "published",
+    "release": true,
+    "language": "en",
+    "abstract": "This paper addresses the problem of hardware architecture verification for distributed industrial automated process control systems (APCS) deployed at large-scale chemical plants under conditions of incomplete information about the controlled process. The hardware architecture of an APCS is typically designed at the early stages of system development based primarily on the engineer’s experience. As a result, the obtained architecture is rarely evaluated in terms of its impact on the control performance of the dynamic process. A method for the verification and comparison of alternative hardware architectures of industrial control systems using a dynamic model of the technological process is proposed. The hardware architecture is represented as a set of communication channels between the controlled process and the controller. As a case study, a mathematical model of the absorption unit of a sulfuric acid production plant was developed, its parameters were identified from historical process data, and a controller was synthesized using the linear matrix inequality (LMI) approach. Closed-loop simulations were performed for two alternative APCS hardware architectures: one synthesized using specialized optimization software and another designed manually by an engineer. A set of metrics for their comparative evaluation is proposed. The results demonstrate that the synthesized architecture, owing to the use of high-performance controllers, provides lower signal transmission delays while achieving comparable or superior control quality indicators.",
+    "summary": "This journal paper joins architecture selection to process dynamics. It compares two concrete designs on an identified chemical-process model, showing why a cheaper hardware arrangement still needs closed-loop verification. The results also expose a tradeoff: improved response in fast loops accompanies a somewhat higher failure probability that remains within the specified limit.",
+    "contributions": [
+      "Maps hardware architecture into delay and packet-loss models for closed-loop evaluation.",
+      "Compares a manual and a synthesized architecture using an identified absorption-unit model and normalized error metrics."
+    ],
+    "limitations": [
+      "The reported comparison concerns two architectures of one chemical-process unit.",
+      "The preferred choice remains a tradeoff between cost, reliability and dynamic performance."
+    ],
+    "topics": [
+      "verification",
+      "optimization"
+    ],
+    "citation_note": "Please cite the original journal article. The English download is an author translation, not a separate journal publication.",
+    "publication_date": "2026-10-27",
+    "abstract_kind": "original_english",
+    "publication_language": "ru",
+    "external_fulltext_url": "https://arxiv.org/abs/2612.03870",
+    "arxiv_id": "2612.03870",
+    "files": [
+      {
+        "file": "media/papers/source-5-en.pdf",
+        "language": "en",
+        "label": "Author English translation",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "download_name": "paper.pdf",
+        "sha256": "9ff2a6489aec534f5377ff9721b8bae041f8d211c598f95c7f934d9660df7719"
+      },
+      {
+        "file": "media/papers/source-4-ru.pdf",
+        "language": "ru",
+        "label": "Russian published original",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "download_name": "original-ru.pdf",
+        "sha256": "fe326120c374c82da321fc053b0a300bbcf7c22c88e9b63bfd66040ac1eb5bb8"
+      }
+    ],
+    "issn": "1991-8542"
+  },
+  {
+    "id": "2024-architecture-selection-criteria",
+    "source_ids": [
+      6
+    ],
+    "title": "Criteria for Selection of the Optimal Architecture of a Distributed Industrial Process Control System for Large Enterprises",
+    "title_kind": "official",
+    "authors": [
+      "Ruslan Zakirzyanov"
+    ],
+    "year": 2024,
+    "type": "conference",
+    "venue": "Mathematical Methods in Technologies and Engineering (MMTT-37)",
+    "volume": null,
+    "issue": "10",
+    "pages": "17-23",
+    "doi": null,
+    "original_url": "https://cloud.mail.ru/public/Jtyf/1nUkQ3y2q",
+    "publication_status": "published",
+    "release": true,
+    "language": "ru",
+    "abstract": "A modern approach to the building of automated control systems for technological processes of large enterprises is described. The main options for the structural implementation of distributed control systems are considered. Criteria for optimizing the structure of a distributed control system are proposed. The stages of modeling distributed control systems are described. A brief description of optimization criteria is given. Recommendations for the implementation of the optimization algorithm and further research are given. Related current areas of research in distributed process control systems are covered.",
+    "summary": "A starting point for the research sequence. It identifies what an architecture optimization method should measure before selecting an algorithm: response time, reliability and cost. The article also explains why communication and conversion delays belong in the distributed system model, establishing the motivation for the later synthesis and dynamic-verification studies.",
+    "contributions": [
+      "Organizes architecture evaluation around response time, reliability and lifecycle expenditure.",
+      "Sets out six connected stages for modeling and verifying distributed control systems."
+    ],
+    "limitations": [
+      "The article develops criteria and a design framework; it does not report a completed optimization algorithm."
+    ],
+    "topics": [
+      "optimization",
+      "verification"
+    ],
+    "citation_note": null,
+    "abstract_kind": "original_english",
+    "files": [
+      {
+        "file": "media/papers/source-6-ru.pdf",
+        "language": "ru",
+        "label": "Russian published version",
+        "license": "Shared by the author; see publication-specific rights",
+        "sha256": "366af4ba87794a204fb4b65f333b7db0cd8f402a34ae5ae18d378f5d930c37b6",
+        "download_name": "paper.pdf"
+      }
+    ],
+    "source_link_label": "Journal archive",
+    "source_url_kind": "proceedings"
+  },
+  {
+    "id": "2025-architecture-optimization-method",
+    "source_ids": [
+      7
+    ],
+    "title": "A Method for Optimizing the Structure of the Software and Hardware Complex of a Distributed Process Control System for Large Industrial Enterprises",
+    "title_kind": "translated",
+    "authors": [
+      "Ruslan Zakirzyanov"
+    ],
+    "year": 2025,
+    "type": "conference",
+    "venue": "Management of Large-Scale Systems Development (MLSD 2025), Russian proceedings",
+    "volume": null,
+    "issue": null,
+    "pages": "1002-1010",
+    "doi": null,
+    "original_url": "https://mlsd2025.ipu.ru/proceedings/1002.pdf",
+    "publication_status": "published",
+    "release": true,
+    "language": "ru",
+    "abstract": "The paper proposes a method for optimizing the structure of the software and hardware complex of an automated continuous process control system for large industrial enterprises. General information is given on the relevance of selecting the structure of a system built from mass-produced components; the optimization problem is formally described, and its objective and constraints are identified. A solution method using the ant colony metaheuristic algorithm is described. A numerical solution example is presented, the results of the algorithm are analyzed, and directions for further research are identified.",
+    "summary": "This paper moves from architecture criteria to an explicit search procedure. Its numerical examples make the role of hierarchy depth visible: a requirement that cannot be met with three levels may become feasible with four. It also documents an important practical weakness of the basic ant colony algorithm, namely increasingly variable solution quality on larger structures.",
+    "contributions": [
+      "Defines a cost-minimizing hierarchy problem with capacity, memory, timing and reliability constraints.",
+      "Demonstrates ant colony construction and analyzes the effects of size and hierarchy depth."
+    ],
+    "limitations": [
+      "The model excludes horizontal links and assumes independent device failures.",
+      "The basic ant colony algorithm can become trapped near local optima."
+    ],
+    "topics": [
+      "optimization"
+    ],
+    "citation_note": "Russian proceedings paper. A related English IEEE conference publication has a separate bibliographic record.",
+    "related_publications": [
+      {
+        "title": "A Method for Optimizing the Structure of the Software and Hardware Complex of a Distributed Process Control System for Large Industrial Enterprises",
+        "doi": "10.1109/MLSD65526.2025.11220659",
+        "note": "Related English conference publication; separate bibliographic record."
+      }
+    ],
+    "abstract_kind": "translated_from_russian",
+    "files": [
+      {
+        "file": "media/papers/source-7-ru.pdf",
+        "language": "ru",
+        "label": "Russian published version",
+        "license": "Shared by the author; see publication-specific rights",
+        "sha256": "44dfe7615a70691fc98304e5751485fe1e6afbfd24345286e8b594388d9728f4",
+        "download_name": "paper.pdf"
+      }
+    ]
+  },
+  {
+    "id": "2025-oil-gas-metaheuristic-optimization",
+    "source_ids": [
+      8
+    ],
+    "title": "Structural Optimization of Software and Hardware Complex of Automated Process Control Systems of Oil and Gas Industry Enterprises Using Metaheuristic Algorithms",
+    "title_kind": "official",
+    "authors": [
+      "Ruslan Zakirzyanov"
+    ],
+    "year": 2025,
+    "type": "conference",
+    "venue": "2025 International Russian Automation Conference (RusAutoCon)",
+    "volume": null,
+    "issue": null,
+    "pages": "785-789",
+    "doi": "10.1109/rusautocon65989.2025.11177422",
+    "original_url": null,
+    "publication_status": "published",
+    "release": true,
+    "language": "en",
+    "abstract": "Automated process control systems of large enterprises in the oil and gas industry are characterized by complexity and distribution. Designing the structure of such systems is associated with great complexity and is a non-trivial task. Structures built from a large number of serially produced components are often suboptimal. One of the ways to optimize the structure of complex industrial control systems is the use of bioinspired optimization algorithms. This article discusses the use of a metaheuristic algorithm for optimizing the hierarchical structure of the software and hardware complex of the automated process control system in the oil and gas industry. Optimization of the structure comes to the fore when creating a system from components of different manufacturers, for example, within the framework of the Open Process Automation Standard.",
+    "summary": "An English conference paper applying the constrained architecture model to the oil and gas context. It demonstrates how device selection and hierarchy depth affect feasibility and cost, then illustrates a local-search modification to the ant colony method. Its conclusions concern the studied numerical configurations and support approximate design exploration with catalogue components.",
+    "contributions": [
+      "Applies hierarchical cost optimization to distributed control systems in the oil and gas sector.",
+      "Adds local refinement to the ant colony search to reduce stagnation in numerical examples."
+    ],
+    "limitations": [
+      "The formulation assumes a homogeneous tree with equal leaf-to-root path lengths.",
+      "Numerical examples use a simplified device catalogue and do not establish global optimality."
+    ],
+    "topics": [
+      "optimization"
+    ],
+    "citation_note": null,
+    "publication_date": "2025-09-07",
+    "abstract_kind": "original_english",
+    "files": [
+      {
+        "file": "media/papers/source-8-en.pdf",
+        "language": "en",
+        "label": "Author manuscript",
+        "license": "IEEE copyright; author self-archiving terms",
+        "license_url": "https://conferences.ieeeauthorcenter.ieee.org/author-ethics/guidelines-and-policies/post-publication-policies/",
+        "sha256": "bf849119b40b4de536b903429366789e7f1c389cfdc5bf83a540868e7955b16e",
+        "download_name": "paper.pdf"
+      }
+    ],
+    "web_notice": "© 2025 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing this material for advertising or promotional purposes, creating new collective works, for resale or redistribution to servers or lists, or reuse of any copyrighted component of this work in other works."
+  },
+  {
+    "id": "2025-continuous-process-optimization-challenges",
+    "source_ids": [
+      12
+    ],
+    "title": "Problems of Optimizing the Structure of a Distributed Automated Control System for a Continuous Process",
+    "title_kind": "translated",
+    "authors": [
+      "Ruslan Zakirzyanov"
+    ],
+    "year": 2025,
+    "type": "conference",
+    "venue": "Information Technologies, Systems Analysis and Control (ITSAU 2025)",
+    "volume": null,
+    "issue": null,
+    "pages": "253-256",
+    "doi": null,
+    "original_url": "https://www.elibrary.ru/item.asp?id=91606672",
+    "publication_status": "published",
+    "release": true,
+    "language": "ru",
+    "abstract": "The relevant problem of optimizing the structure of a distributed automated control system for a continuous process is considered. A combinatorial optimization problem with multiple constraints is formulated, for which metaheuristic algorithms can be used. Associated problems are formulated, including the choice of optimization algorithm, selection of algorithm parameters, and verification of the resulting control system. An example of a control system for continuous chemical production is considered. The prospects for combining metaheuristic algorithms and machine learning are assessed.",
+    "summary": "This contribution brings algorithm selection, parameter tuning and process verification into one engineering workflow. It reports a chemical-production example in which selected critical loops are simulated after architecture synthesis. The short format gives a useful map of the connected problems, while later papers provide more detailed treatments of individual stages.",
+    "contributions": [
+      "Connects algorithm choice and parameter tuning with subsequent dynamic verification.",
+      "Reports verification of selected important loops in a sulfuric acid production example."
+    ],
+    "limitations": [
+      "Verification covers selected loops under assumptions that allow them to be treated separately.",
+      "The comparison is summarized without a full set of benchmark tables."
+    ],
+    "topics": [
+      "optimization",
+      "verification"
+    ],
+    "citation_note": null,
+    "abstract_kind": "translated_from_russian",
+    "files": [
+      {
+        "file": "media/papers/source-12-ru.pdf",
+        "language": "ru",
+        "label": "Russian author manuscript",
+        "license": "Shared by the author; see publication-specific rights",
+        "sha256": "436f6ddab98e5fd71f1f11d71bf680f51975d2c1110ed348b4ae98294988c8bd",
+        "download_name": "paper.pdf"
+      }
+    ],
+    "source_link_label": "Conference proceedings",
+    "source_url_kind": "proceedings"
+  },
+  {
+    "id": "2025-selecting-process-control-structure",
+    "source_ids": [
+      13
+    ],
+    "title": "On Selecting the Optimal Structure of an Automated Process Control System",
+    "title_kind": "translated",
+    "authors": [
+      "Ruslan Zakirzyanov"
+    ],
+    "year": 2025,
+    "type": "conference",
+    "venue": "URSS 2025",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "original_url": "https://tulsu.ru/storage/app/media/events/393/%D0%A1%D0%B1%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%20%D0%A3%D0%A0%D0%A1%D0%A1.pdf",
+    "publication_status": "published",
+    "release": true,
+    "language": "ru",
+    "abstract": "At present, automated process control systems (APCS) for large industrial enterprises are generally built on software and hardware complexes [1]. The components of these complexes are mass-produced, so the functionality and characteristics of the resulting control systems are largely determined by their structure.",
+    "summary": "A concise formulation of catalogue-based architecture selection and an approximate solution route. It shows which assumptions make the hierarchy tractable and separates static feasibility from verification against process behavior. The paper is relevant to readers seeking the conceptual transition from architecture criteria to automated construction, rather than a detailed algorithm benchmark.",
+    "contributions": [
+      "Represents architecture construction as constrained minimum-cost tree selection.",
+      "Uses ant colony search with local refinement and identifies process simulation as a verification step."
+    ],
+    "limitations": [
+      "The hierarchy excludes horizontal links and restricts field connections to the leaf level."
+    ],
+    "topics": [
+      "optimization"
+    ],
+    "citation_note": null,
+    "abstract_kind": "author_overview_no_source_abstract",
+    "files": [
+      {
+        "file": "media/papers/source-13-ru.pdf",
+        "language": "ru",
+        "label": "Russian author manuscript",
+        "license": "Shared by the author; see publication-specific rights",
+        "sha256": "28afb9e85d624beb9c2912ec529fe1d6479596a76f540c8e80df377f2995157f",
+        "download_name": "paper.pdf"
+      }
+    ]
+  },
+  {
+    "id": "2025-chemical-process-hierarchy-optimization",
+    "source_ids": [
+      14
+    ],
+    "title": "Optimization of the Structure for Distributed Continuous Process Control System in the Chemical Industry",
+    "title_kind": "official",
+    "authors": [
+      "Ruslan Zakirzyanov"
+    ],
+    "year": 2025,
+    "type": "conference",
+    "venue": "Mathematical Methods in Technologies and Engineering (MMTT-38)",
+    "volume": null,
+    "issue": "7",
+    "pages": "41–47",
+    "doi": null,
+    "original_url": "https://cloud.mail.ru/public/Jtyf/1nUkQ3y2q/%D0%96%D1%83%D1%80%D0%BD%D0%B0%D0%BB%20%D0%9C%D0%9C%D0%A2%D0%A2/2025/%D0%96%D1%83%D1%80%D0%BD%D0%B0%D0%BB%20%E2%84%967/%D0%96%D1%83%D1%80%D0%BD%D0%B0%D0%BB%20%D0%9C%D0%9C%D0%A2%D0%A2%20%E2%84%96%207%20v4%D0%B0.pdf",
+    "publication_status": "published",
+    "release": true,
+    "language": "ru",
+    "abstract": "The article presents the problem of optimizing the structure of a distributed control system for a large industrial facility based on a commercially available software and hardware. Optimization criteria are formulated. The solution of the optimization problem for a hierarchical control system based on a well-known method is given. The disadvantages of the existing methods of optimizing hierarchical structures in application to control systems are indicated. Options for further development and algorithmization of the problem are proposed.",
+    "summary": "An intermediate step between criteria selection and the later constructive search methods. The paper tests what analytical hierarchy optimization can offer, then explains why its result needs engineering refinement. It is especially useful for understanding the distinction between an ideal reference tree and an architecture that can be assembled from real devices.",
+    "contributions": [
+      "Applies an analytical hierarchy method to an industrial control architecture problem.",
+      "Proposes a four-stage sequence from reference structure to technical refinement and verification."
+    ],
+    "limitations": [
+      "The homogeneous-tree assumption limits direct application to practical architectures.",
+      "The analytical method does not directly account for process dynamics."
+    ],
+    "topics": [
+      "optimization"
+    ],
+    "citation_note": null,
+    "abstract_kind": "original_english",
+    "files": [
+      {
+        "file": "media/papers/source-14-ru.pdf",
+        "language": "ru",
+        "label": "Russian author manuscript",
+        "license": "Shared by the author; see publication-specific rights",
+        "sha256": "c2345dc53aafc4deb3e4ecaa8694d49ef0c89f7ae4995d6cb7ff248860e88943",
+        "download_name": "paper.pdf"
+      }
+    ]
+  },
+  {
+    "id": "2025-integrated-oil-gas-architecture",
+    "source_ids": [
+      15
+    ],
+    "title": "An Integrated Approach to Designing the Architecture of Large-Scale Distributed Process Control Systems in the Oil and Gas Industry",
+    "title_kind": "official",
+    "authors": [
+      "Ruslan Zakirzyanov"
+    ],
+    "year": 2025,
+    "type": "conference",
+    "venue": "NITPO 2025 — 14th International Scientific and Practical Conference",
+    "volume": null,
+    "issue": null,
+    "pages": "19-23",
+    "doi": null,
+    "original_url": "https://oilgasconference.ru/conference-archive/work-collection/",
+    "publication_status": "published",
+    "release": true,
+    "language": "ru",
+    "abstract": "Process control systems are utilized in majority of industries. The state-of-art microprocessor technology and a plephora of components make it possible to build large-scale, multifunctional and reliable control systems. When building large systems based on mass-produced components, the problems of development and implementation time, reliability and risk assessment come to the fore. In automated industrial process control systems with a large number of parameters (1000 or more), it becomes necessary to take into account not only the system components, but also their interoperability. Thus, the structure of the system largely determines its functionality. This paper describes a modern approach to the building of automated control systems for technological processes of large enterprises is described. The main options for the structural implementation of distributed control systems are considered. Criteria for optimizing the structure of a distributed control system are proposed.",
+    "summary": "A practice-oriented discussion of why large automation projects require an integrated approach to architecture and engineering tools. It connects system structure to installation schedules, change management, process safety and maintainability. The article provides the industrial motivation for the subsequent mathematical work, with emphasis on design requirements rather than experimental optimization results.",
+    "contributions": [
+      "Compares major architecture configurations in the context of large oil and gas facilities.",
+      "Relates platform selection to engineering effort, commissioning time and safe modification of operating systems."
+    ],
+    "limitations": [
+      "The contribution is a conceptual and engineering discussion rather than a quantitative benchmark."
+    ],
+    "topics": [
+      "requirements",
+      "optimization"
+    ],
+    "citation_note": null,
+    "abstract_kind": "original_english",
+    "files": [
+      {
+        "file": "media/papers/source-15-ru.pdf",
+        "language": "ru",
+        "label": "Russian published version",
+        "license": "Shared by the author; see publication-specific rights",
+        "sha256": "ca33b40e06ee8bc711e7847b22af3ec63ab6a46003a62320bec2bcb9b19e46d2",
+        "download_name": "paper.pdf"
+      }
+    ],
+    "source_link_label": "Organizer archive",
+    "source_url_kind": "conference_homepage"
+  },
+  {
+    "id": "2025-optimization-algorithm-evaluation",
+    "source_ids": [
+      16
+    ],
+    "title": "Evaluating Algorithms for Optimizing the Structure of a Distributed Process Control System",
+    "title_kind": "translated",
+    "authors": [
+      "Ruslan Zakirzyanov"
+    ],
+    "year": 2025,
+    "type": "conference",
+    "venue": "Software and Hardware Support for Automated Systems (PTOAS 2025)",
+    "volume": null,
+    "issue": null,
+    "pages": "116-118",
+    "doi": null,
+    "original_url": "https://journal.altstu.ru/konf_2025/2025_1/150/release.pdf",
+    "publication_status": "published",
+    "release": true,
+    "language": "ru",
+    "abstract": "Modern production generally has a high level of automation. Enterprises in the mechanical engineering, oil and gas, chemical, and food industries actively use automated process control systems (APCS) to improve product quality, ensure process safety, and achieve economic efficiency. Modern APCS are characterized by large numbers of monitored parameters and geographical distribution. Such complex systems are mainly built on software and hardware complexes. In this context, the design engineer must construct a system structure that properly controls the object or process, meets the imposed constraints, and has the lowest possible cost.",
+    "summary": "A brief experimental comparison focused on choosing a search method and its parameters. It reports that local refinement improves the ant colony approach in the tested cases, while also examining reinforcement learning. The results help motivate later, more detailed studies of parameter tuning and learning-guided construction for the same architecture problem.",
+    "contributions": [
+      "Compares several metaheuristics and reinforcement learning on industrially motivated test cases.",
+      "Examines starting conditions, parameter schedules and local-search refinement."
+    ],
+    "limitations": [
+      "The short paper does not provide the detailed benchmark tables needed for a general algorithm ranking."
+    ],
+    "topics": [
+      "optimization"
+    ],
+    "citation_note": null,
+    "abstract_kind": "author_overview_no_source_abstract",
+    "files": [
+      {
+        "file": "media/papers/source-16-ru.pdf",
+        "language": "ru",
+        "label": "Russian author manuscript",
+        "license": "Shared by the author; see publication-specific rights",
+        "sha256": "6e3d452611d99284d920735eb5a724edbe5d514e3fd1d6237b984e313a8d7651",
+        "download_name": "paper.pdf"
+      }
+    ],
+    "source_link_label": "Published proceedings PDF",
+    "source_url_kind": "proceedings"
+  },
+  {
+    "id": "2025-metaheuristic-industrial-control",
+    "source_ids": [
+      17,
+      18
+    ],
+    "title": "Application of Metaheuristic Algorithms for Optimizing the Structure of Industrial Control System",
+    "title_kind": "official",
+    "authors": [
+      "Ruslan M. Zakirzyanov"
+    ],
+    "year": 2025,
+    "type": "conference",
+    "venue": "2025 VI International Conference on Control in Technical Systems (CTS)",
+    "volume": null,
+    "issue": null,
+    "pages": "34-36",
+    "doi": "10.1109/cts67336.2025.11196304",
+    "original_url": null,
+    "publication_status": "published",
+    "release": true,
+    "language": "en",
+    "abstract": "Modern automation systems for technological process control are mainly implemented using software and hardware complexes. Optimization of the structure of such complexes within the framework of the automated process control system is a relevant scientific and practical task. Metaheuristic algorithms inspired by biological mechanisms are increasingly used to find solutions under conditions of multiple constraints and high combinatorial complexity. The article considers an approach to structural optimization of a control system using this class of algorithms. A formalized statement of the problem is presented, the choice of method is substantiated, and the applied methodology is described. A numerical example is given demonstrating the effectiveness of the approach. Recommendations for improving the algorithm and checking the obtained results are also given.",
+    "summary": "An English presentation of the architecture formulation and two metaheuristic solution methods. The comparison is useful because both algorithms produce the same result on the displayed example, while sharing a need for local refinement. The paper links the method to an industrial design application but does not quantify the reported project cost reduction.",
+    "contributions": [
+      "Compares ant colony and grey wolf methods on the same constrained hierarchy problem.",
+      "Reports local-search modifications and application of the results to sulfuric acid plant design."
+    ],
+    "limitations": [
+      "The numerical comparison is limited, and the industrial cost reduction is not quantified in the supplied text."
+    ],
+    "topics": [
+      "optimization"
+    ],
+    "citation_note": "This record cites the English IEEE CTS publication, pp. 34-36. The related Russian proceedings text has different pagination (pp. 35-37).",
+    "publication_date": "2025-09-17",
+    "abstract_kind": "original_english",
+    "files": [
+      {
+        "file": "media/papers/source-17-en.pdf",
+        "language": "en",
+        "label": "Author manuscript",
+        "license": "IEEE copyright; author self-archiving terms",
+        "license_url": "https://conferences.ieeeauthorcenter.ieee.org/author-ethics/guidelines-and-policies/post-publication-policies/",
+        "sha256": "93cfd8cffba2cca9096d0b4af136b697ae3a4c4da453a58c209959d5f7a18d64",
+        "download_name": "paper.pdf"
+      },
+      {
+        "file": "media/papers/source-18-ru.pdf",
+        "language": "ru",
+        "label": "Russian proceedings counterpart: author manuscript",
+        "license": "Author-hosted manuscript; no open reuse license asserted",
+        "sha256": "40f2a4de56755a519b64bb055da85ea31dfe7f9ab8ee4a6e4c239ef6e5ed780b",
+        "download_name": "original-ru.pdf"
+      }
+    ],
+    "web_notice": "© 2025 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing this material for advertising or promotional purposes, creating new collective works, for resale or redistribution to servers or lists, or reuse of any copyrighted component of this work in other works."
+  },
+  {
+    "id": "2025-distributed-architecture-synthesis",
+    "source_ids": [
+      19
+    ],
+    "title": "The Task of Synthesis the Optimal Architecture of the Software and Hardware Complex of a Distributed Process Control System",
+    "title_kind": "official",
+    "authors": [
+      "Ruslan Zakirzyanov"
+    ],
+    "year": 2025,
+    "type": "conference",
+    "venue": "XII International Chetaev Conference: Analytical Mechanics, Stability and Control",
+    "volume": "2",
+    "issue": null,
+    "pages": "136-140",
+    "doi": null,
+    "original_url": "https://kai.ru/chetaevskaya-konferenciya-2025",
+    "publication_status": "published",
+    "release": true,
+    "language": "ru",
+    "abstract": "The problem of synthesis the optimal architecture of an automated process control system for a large industrial facility is considered. The concept of a distributed control system (DCS) as a software and hardware complex is given. The formal task of implementing the optimal hierarchical architecture of the DCS is given. Optimization criteria and constraints are defined. Directions for further research are given.",
+    "summary": "A mathematical problem statement presented at the Chetaev conference. It makes resource and timing restrictions explicit and separates the fixed properties of industrial devices from the choice of system hierarchy. Its role in the research sequence is foundational: it defines the design problem before the later algorithm and process-verification studies.",
+    "contributions": [
+      "Formalizes hierarchy synthesis using cost, channel, memory, timing and reliability quantities.",
+      "Identifies dynamic simulation as a separate check on the synthesized control system."
+    ],
+    "limitations": [
+      "Device failure probabilities are treated as constants although real reliability varies with time.",
+      "The paper develops the formulation rather than reporting a complete search benchmark."
+    ],
+    "topics": [
+      "optimization"
+    ],
+    "citation_note": null,
+    "abstract_kind": "original_english",
+    "files": [
+      {
+        "file": "media/papers/source-19-ru.pdf",
+        "language": "ru",
+        "label": "Russian author manuscript",
+        "license": "Shared by the author; see publication-specific rights",
+        "sha256": "d6f9a5905d10ddef3eb7b0d6b143711a53cd27c5197ba258203db02aa9ff10a5",
+        "download_name": "paper.pdf"
+      }
+    ],
+    "source_link_label": "Conference website",
+    "source_url_kind": "conference_homepage"
+  },
+  {
+    "id": "2025-modified-aco-parameter-selection",
+    "source_ids": [
+      20
+    ],
+    "title": "Parameter Selection for a Modified Ant Colony Algorithm to Optimize the Structure of a Large Industrial Control System",
+    "title_kind": "translated",
+    "authors": [
+      "Ruslan Zakirzyanov"
+    ],
+    "year": 2025,
+    "type": "conference",
+    "venue": "Electronic Devices and Control Systems (ESiSU 2025)",
+    "volume": "2",
+    "issue": null,
+    "pages": "174–176",
+    "doi": null,
+    "original_url": "https://storage.tusur.ru/files/186897/%D0%9E%D0%B1%D0%BB%20%D0%AD%D0%A1%D0%A1%D0%A3-2025-22%D1%87.pdf",
+    "publication_status": "published",
+    "release": true,
+    "language": "ru",
+    "abstract": "The problem of finding the optimal structure of a distributed process control system for a large industrial facility is described. Various methods for solving the problem are proposed. The ant colony metaheuristic algorithm for constructing the optimal tree-like structure of a control system is described. Options for selecting the parameters of this algorithm are considered.",
+    "summary": "A focused study of a practical difficulty in ant colony search: choosing parameter values and schedules. The local-search operations are described concretely, and a small case is checked against an exact result. The paper also illustrates why recommendations about heuristic and pheromone weighting must be tied to the tested problem size.",
+    "contributions": [
+      "Defines local-search operations that modify a candidate hardware tree.",
+      "Compares constant and changing parameter settings against an exact result for a 39-loop case."
+    ],
+    "limitations": [
+      "The detailed parameter experiment uses one small configuration; the paper reports different behavior at larger sizes."
+    ],
+    "topics": [
+      "optimization"
+    ],
+    "citation_note": null,
+    "abstract_kind": "translated_from_russian",
+    "files": [
+      {
+        "file": "media/papers/source-20-ru.pdf",
+        "language": "ru",
+        "label": "Russian author manuscript",
+        "license": "Shared by the author; see publication-specific rights",
+        "sha256": "1c44c13ec55f4634f9efa852afd867a72c60636a2a5a023d74e91a75aa49eaea",
+        "download_name": "paper.pdf"
+      }
+    ]
+  },
+  {
+    "id": "2026-hybrid-synthesis-model-verification",
+    "source_ids": [
+      23
+    ],
+    "title": "Hybrid Metaheuristic Optimization of Distributed Control System Hardware Architecture with Model-Based Verification",
+    "title_kind": "official",
+    "authors": [
+      "Ruslan Zakirzyanov"
+    ],
+    "year": 2026,
+    "type": "conference",
+    "venue": "IFAC World Congress 2026",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "original_url": "https://arxiv.org/abs/2605.14788",
+    "publication_status": "accepted",
+    "release": true,
+    "language": "en",
+    "abstract": "Large-scale chemical plants rely on distributed process control systems (PCS) comprising numerous processing units, communication modules, and I/O devices interconnected via industrial networks. The design of a cost-efficient and reliable hardware architecture under partial uncertainty in plant parameters remains a challenging combinatorial optimization problem. This paper proposes a formal model for distributed control system hardware architecture synthesis. A hybrid ant colony-based metaheuristic framework is developed to construct feasible hierarchical architectures. The proposed approach is validated on a large-scale sulfuric acid plant control system case study. Plant parameters are identified from operational data, system stability is analyzed, and a controller synthesis is performed based on the optimized architecture. The results demonstrate the feasibility of the approach and confirm that the obtained architecture satisfies structural and dynamic performance requirements.",
+    "summary": "An accepted conference manuscript that combines architecture construction and model-based verification in one industrial example. It reports the catalogue and interface context, the synthesized hierarchy and a dynamic assessment of a selected subsystem. It supports the feasibility of the combined workflow while leaving broad scalability and comparative validation for additional studies.",
+    "contributions": [
+      "Combines deterministic hierarchy construction with adaptive ant colony device selection.",
+      "Verifies a synthesized sulfuric acid plant architecture using an identified dynamic model."
+    ],
+    "limitations": [
+      "Dynamic validation covers a selected subsystem of one plant.",
+      "The reported feasibility rate is 50.11%; broader scalability and method comparisons remain open."
+    ],
+    "topics": [
+      "optimization",
+      "verification"
+    ],
+    "citation_note": "Author manuscript accepted for IFAC World Congress 2026. A final proceedings DOI has not been established for this record; the public manuscript is arXiv:2605.14788.",
+    "abstract_kind": "original_english",
+    "external_fulltext_url": "https://arxiv.org/abs/2605.14788",
+    "arxiv_id": "2605.14788",
+    "files": [
+      {
+        "file": "media/papers/source-23-en.pdf",
+        "language": "en",
+        "label": "Author Accepted Manuscript",
+        "license": "CC BY-NC-ND 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "download_name": "paper.pdf",
+        "sha256": "c3b3357ab82fcbdc61bceecff773926f35d9a11887da2049340d4e9128454e23"
+      }
+    ],
+    "web_notice": "© 2026 the authors. This work has been accepted to IFAC for publication under a Creative Commons Licence CC-BY-NC-ND."
+  },
+  {
+    "id": "2026-nsga-ii-multiobjective-design",
+    "source_ids": [
+      24
+    ],
+    "title": "Multi-Objective Optimization of the Hardware Architecture of a Distributed APCS Using the NSGA-II Genetic Algorithm",
+    "title_kind": "official",
+    "authors": [
+      "Ruslan Zakirzyanov"
+    ],
+    "year": 2026,
+    "type": "conference",
+    "venue": "Intelligent Systems and Information Technologies (IS&IT 2026)",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "original_url": "https://icai.sfedu.ru/wp-content/uploads/2026/08/27-08-2026_13-19-41.zip",
+    "publication_status": "published",
+    "release": true,
+    "language": "ru",
+    "abstract": "The problem of designing the hardware architecture of a distributed automated process control system (APCS) for continuous processes is considered. The single-objective formulation hides the trade-off between cost, reliability, signal processing time, and feasibility of the architecture. A multi-objective formulation is proposed and solved by the NSGA-II genetic algorithm with a problem-specific encoding of the hierarchical structure and built-in feasibility repair. Using a sulfuric acid plant (1063 input/output signals) as a case study, a set of compromise architectures is built. A comparison with the ε-constraint and weighted-sum methods shows that, in a single run without weight enumeration, the genetic algorithm yields a denser non-dominated set: by hypervolume it significantly outperforms ε-constraint and matches the weighted sum, also covering non-convex regions of the front.",
+    "summary": "This paper changes the output of synthesis from one low-cost design to a set of tradeoffs. It is useful when reliability and timing cannot be reduced to fixed acceptance thresholds alone. The comparison is carefully bounded: the reported statistical advantage concerns the epsilon-constraint baseline, not a significant improvement over every alternative.",
+    "contributions": [
+      "Defines a three-objective cost, reliability and processing-time architecture problem.",
+      "Uses NSGA-II with domain-specific encoding and repair, comparing the resulting fronts with two scalarization methods."
+    ],
+    "limitations": [
+      "The experiment uses one industrial example and ten runs per method.",
+      "The hypervolume difference from weighted aggregation is not statistically significant."
+    ],
+    "topics": [
+      "optimization"
+    ],
+    "citation_note": null,
+    "abstract_kind": "original_english",
+    "files": [
+      {
+        "file": "media/papers/source-24-ru.pdf",
+        "language": "ru",
+        "label": "Russian author manuscript",
+        "license": "Shared by the author; see publication-specific rights",
+        "sha256": "af78820e3de41082b6e871ed1b2dde1a5d2f80e03c248b670cf4ac7725e1b479",
+        "download_name": "paper.pdf"
+      }
+    ]
+  },
+  {
+    "id": "2026-aco-parameters-case-study",
+    "source_ids": [
+      25
+    ],
+    "title": "Metaheuristic Algorithm Parameters Selection for Building an Optimal Hierarchical Structure of a Control System: A Case Study",
+    "title_kind": "official",
+    "authors": [
+      "Ruslan Zakirzyanov"
+    ],
+    "year": 2026,
+    "type": "conference",
+    "venue": "2026 IEEE 23rd Mediterranean Electrotechnical Conference (MELECON)",
+    "volume": null,
+    "issue": null,
+    "pages": "1-4",
+    "doi": "10.1109/melecon64486.2026.11418819",
+    "original_url": "https://doi.org/10.1109/MELECON64486.2026.11418819",
+    "publication_status": "published",
+    "release": true,
+    "language": "en",
+    "abstract": "Metaheuristic algorithms are currently widely used to solve a variety of optimization problems across various industries. This article discusses the application of a metaheuristic algorithm to optimize the hierarchical architecture of an industrial distributed control system. The success of the algorithm depends largely on the choice of starting conditions and algorithm parameters. We examine the impact of parameter selection on the convergence of a modified ant colony algorithm and provide recommendations for tuning the algorithm to achieve optimal results for a specific industrial problem. The findings presented in this article can also be applied to other combinatorial optimization problems.",
+    "summary": "An English case study of how ant colony parameter schedules change architecture cost and consistency. It evaluates repeated runs rather than relying only on one favorable result. Its most useful lesson is the dependence of tuning on the particular configuration: the tested schedule is evidence for this case, not a universal setting for industrial architecture search.",
+    "contributions": [
+      "Compares constant and iteration-dependent ACO parameters over 30 runs per configuration.",
+      "Reports best cost, mean cost and variability for a 200-loop architecture problem."
+    ],
+    "limitations": [
+      "The detailed tuning result concerns a fixed four-level, five-device-type problem.",
+      "The hierarchy excludes horizontal connections and requires separate process verification."
+    ],
+    "topics": [
+      "optimization"
+    ],
+    "citation_note": null,
+    "publication_date": "2026-02-02",
+    "abstract_kind": "original_english",
+    "external_fulltext_url": "https://arxiv.org/abs/2603.11091",
+    "arxiv_id": "2603.11091",
+    "files": [
+      {
+        "file": "media/papers/source-25-en.pdf",
+        "language": "en",
+        "label": "Author Accepted Manuscript",
+        "license": "IEEE author self-archiving permission; copyright IEEE",
+        "license_url": "https://conferences.ieeeauthorcenter.ieee.org/author-ethics/guidelines-and-policies/post-publication-policies/",
+        "download_name": "paper.pdf",
+        "sha256": "b7784672c00c9696b4bb509a3ac149f773fa36acadecd34bdcab797f2c44954b"
+      }
+    ],
+    "web_notice": "© 2026 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing this material for advertising or promotional purposes, creating new collective works, for resale or redistribution to servers or lists, or reuse of any copyrighted component of this work in other works."
+  },
+  {
+    "id": "2026-architecture-methods-comparison",
+    "source_ids": [
+      26
+    ],
+    "title": "Comparative Analysis of Methods for Constructing the Software and Hardware Architecture of Large-Scale Distributed Process Control Systems",
+    "title_kind": "translated",
+    "authors": [
+      "Ruslan Zakirzyanov"
+    ],
+    "year": 2026,
+    "type": "conference",
+    "venue": "Management of Large-Scale System Development (MLSD 2026)",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "original_url": "https://mlsd2026.ipu.ru/",
+    "publication_status": "published",
+    "release": true,
+    "language": "ru",
+    "abstract": "Eight methods for constructing the hardware structure of the software and hardware complex of a distributed automated process control system are compared: the hybrid CGBS method, four metaheuristic algorithms (ant colony optimization, a genetic algorithm, particle swarm optimization, and simulated annealing), two learning-based methods (gradient boosting and reinforcement learning), and random search. With the same time budget, the minimum and mean cost of feasible solutions, the standard deviation of cost, and computation time are evaluated on synthetic and real-world (sulfuric acid production) datasets. On the synthetic dataset, CGBS provides the lowest minimum and mean cost. On the real-world dataset, gradient boosting gives the lowest mean cost, while reinforcement learning has the lowest standard deviation. Ant colony optimization finds the best individual solution but exhibits high variability in its results. Under the same time budget, classical metaheuristics do not outperform random search by average rank across the problem sizes considered.",
+    "summary": "A broader benchmark that qualifies the favorable results of earlier ant colony studies. Equal time budgets reveal differences between the best solution a method occasionally finds and its typical output. The paper offers evidence for selecting a construction method according to project scale and engineering priorities, with learned methods and the hybrid approach performing well in the reported settings.",
+    "contributions": [
+      "Compares eight construction methods under equal computation-time budgets.",
+      "Separates best cost, mean cost and variability on synthetic and industrial instances."
+    ],
+    "limitations": [
+      "The study covers a limited set of instance sizes and one industrial project.",
+      "Results depend on the implemented methods and budget; no method is best on every reported measure."
+    ],
+    "topics": [
+      "optimization"
+    ],
+    "citation_note": null,
+    "abstract_kind": "translated_from_russian",
+    "files": [
+      {
+        "file": "media/papers/source-26-ru.pdf",
+        "language": "ru",
+        "label": "Russian author manuscript",
+        "license": "Shared by the author; see publication-specific rights",
+        "sha256": "7d9f77521c650719b8bf363fc1e2c3e43a272c71738fb6a9bb87ef0aaa0d4ef3",
+        "download_name": "paper.pdf"
+      }
+    ],
+    "source_link_label": "Conference website",
+    "source_url_kind": "conference_homepage"
+  },
+  {
+    "id": "2026-hybrid-metaheuristic-structural-optimization",
+    "source_ids": [
+      28
+    ],
+    "title": "On the Structural Optimization of Industrial Control Systems Using Metaheuristic Algorithms",
+    "title_kind": "official",
+    "authors": [
+      "Ruslan Zakirzyanov"
+    ],
+    "year": 2026,
+    "type": "conference",
+    "venue": "2026 International Russian Automation Conference (RusAutoCon)",
+    "volume": null,
+    "issue": null,
+    "pages": "280-284",
+    "doi": "10.1109/rusautocon69876.2026.11707364",
+    "original_url": "https://doi.org/10.1109/RusAutoCon69876.2026.11707364",
+    "publication_status": "published",
+    "release": true,
+    "language": "en",
+    "abstract": "The paper addresses the synthesis of a cost-optimal hardware architecture of the automated process control system (APCS) for continuous processes. The problem is formalized as the search for a minimum-cost rooted tree of devices subject to constraints on the number of I/O channels, the types and number of communication interfaces, the information capacity of processors, the regulation time and the reliability. The signals are grouped by control rooms. The problem is NP-hard, and a hybrid method is proposed that combines a deterministic hierarchy construction with a modified ant colony optimization (ACO) for device-type selection, enhanced by an adaptive heuristic. On ten instances the method is compared with a genetic algorithm (GA), particle swarm optimization (PSO), simulated annealing (SA) and CP-SAT over 30 runs each. By the best found cost the hybrid ACO outperforms GA, PSO and SA on all instances with more than 100 IOs (by 14-38 %) and runs 9-14 times faster. By the median cost, however, the deterministic-greedy baselines are more reliable – GA attains the best Friedman rank – because the cost of the ACO runs is highly variable. All differences are confirmed by the Friedman and Wilcoxon tests. The method targets the early-design search for the cheapest feasible architecture and synthesizes one within minutes at industrial scale (A up to 1086).",
+    "summary": "A comparative study with an important qualification: the hybrid ant colony method excels at discovering a cheap candidate, but its typical run can be worse than a more consistent baseline. It also records the scaling limit of the tested CP-SAT formulation. This distinction helps engineers decide whether repeated exploration or predictable output matters more for a design task.",
+    "contributions": [
+      "Combines room-aware deterministic construction with adaptive ant colony device selection.",
+      "Compares best and median cost, runtime and an exact-model baseline across multiple problem sizes."
+    ],
+    "limitations": [
+      "ACO costs vary widely; deterministic-greedy baselines have better median performance on most compared sizes.",
+      "The exact-solver scaling result applies to the specific CP-SAT formulation tested."
+    ],
+    "topics": [
+      "optimization"
+    ],
+    "citation_note": null,
+    "publication_date": "2026-09",
+    "abstract_kind": "original_english",
+    "external_fulltext_url": "https://arxiv.org/abs/2610.15052",
+    "arxiv_id": "2610.15052",
+    "files": [
+      {
+        "file": "media/papers/source-28-en.pdf",
+        "language": "en",
+        "label": "Author Accepted Manuscript",
+        "license": "IEEE author self-archiving permission; copyright IEEE",
+        "license_url": "https://conferences.ieeeauthorcenter.ieee.org/author-ethics/guidelines-and-policies/post-publication-policies/",
+        "download_name": "paper.pdf",
+        "sha256": "8a4bc6d5f2c903f97f740eeace40492edc37b98d65674983bef0848adfd5db51"
+      }
+    ],
+    "web_notice": "© 2026 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing this material for advertising or promotional purposes, creating new collective works, for resale or redistribution to servers or lists, or reuse of any copyrighted component of this work in other works."
+  },
+  {
+    "id": "2026-hyperparameter-optimization",
+    "source_ids": [
+      29,
+      30
+    ],
+    "title": "Improving a Hybrid Algorithm for APCS Hierarchical Architecture Design via Hyperparameter Optimization",
+    "title_kind": "official",
+    "authors": [
+      "Ruslan M. Zakirzyanov"
+    ],
+    "year": 2026,
+    "type": "conference",
+    "venue": "2026 XXIX International Conference on Soft Computing and Measurements (SCM)",
+    "volume": null,
+    "issue": null,
+    "pages": "325-328",
+    "doi": "10.1109/scm71573.2026.11625870",
+    "original_url": "https://doi.org/10.1109/SCM71573.2026.11625870",
+    "publication_status": "published",
+    "release": true,
+    "language": "en",
+    "abstract": "Automated process control systems, widely used in industry, have a hierarchical multi-level tree-based architecture and are built using specialized hardware and software. Constructing such a control system from off-the-shelf industrial components with predetermined characteristics is a complex combinatorial optimization problem with multiple constraints. A hybrid method for constructing a tree-based structure is considered, combining a deterministic construction algorithm and an ant colony metaheuristic for device selection. The effectiveness of the metaheuristic algorithm depends on its hyperparameters, which are proposed to be optimized. This paper presents a general problem formulation, defines optimization criteria, describes the solution method, and provides several numerical examples.",
+    "summary": "A focused treatment of hyperparameter tuning within the hybrid architecture constructor. It examines feasibility and variability together, rather than optimizing only the cheapest result. The paper also makes the roles of the deterministic constructor, adaptive heuristic and local-search stage explicit, providing a useful bridge between basic ant colony synthesis and later learning-guided methods.",
+    "contributions": [
+      "Tunes ACO parameters with NSGA-II using feasibility and solution-variability objectives.",
+      "Combines adaptive device selection with a feasible, cost-improving local replacement operation."
+    ],
+    "limitations": [
+      "The experiments use a limited catalogue and specified numerical scenarios.",
+      "Higher feasibility alone does not ensure the lowest cost; local refinement remains consequential."
+    ],
+    "topics": [
+      "optimization"
+    ],
+    "citation_note": "This record cites the English IEEE publication. The related Russian proceedings text has a separate bibliographic identity.",
+    "publication_date": "2026-05",
+    "abstract_kind": "original_english",
+    "external_fulltext_url": "https://arxiv.org/abs/2608.01296",
+    "arxiv_id": "2608.01296",
+    "files": [
+      {
+        "file": "media/papers/source-29-en.pdf",
+        "language": "en",
+        "label": "Author Accepted Manuscript",
+        "license": "IEEE author self-archiving permission; copyright IEEE",
+        "license_url": "https://conferences.ieeeauthorcenter.ieee.org/author-ethics/guidelines-and-policies/post-publication-policies/",
+        "download_name": "paper.pdf",
+        "sha256": "288d6f6cfb42fe35adde1b0e047388ffc00580f1f8b6edae334e44dd6526c201"
+      },
+      {
+        "file": "media/papers/source-30-ru.pdf",
+        "language": "ru",
+        "label": "Russian proceedings counterpart: author manuscript",
+        "license": "Shared by the author; see publication-specific rights",
+        "sha256": "a5721191fbe6343b7fe9d0e77f7f7fe66ec237a2a5b0de8277aa8c016fff30ba",
+        "download_name": "original-ru.pdf"
+      }
+    ],
+    "web_notice": "© 2026 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing this material for advertising or promotional purposes, creating new collective works, for resale or redistribution to servers or lists, or reuse of any copyrighted component of this work in other works."
+  },
+  {
+    "id": "2026-llm-requirements-formalization",
+    "source_ids": [
+      31
+    ],
+    "title": "A Method for Extracting and Formalizing Process Control Design Requirements from Technical Documentation Using Large Language Models",
+    "title_kind": "translated",
+    "authors": [
+      "Ruslan Zakirzyanov"
+    ],
+    "year": 2026,
+    "type": "abstract",
+    "venue": "Measurements, Automation and Modeling in Industry and Scientific Research (IAMP 2026)",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "original_url": "https://disk.yandex.ru/d/2FJzmQIWzTrh7w",
+    "publication_status": "published",
+    "release": true,
+    "language": "ru",
+    "abstract": "Design of the software and hardware complex of a distributed automated process control system begins with studying the technical specification. Automated synthesis of the complex's structure requires a formal requirements model as input: the number of input/output channels by signal type, the set of interfaces, the number of rooms in which equipment is located, and the allowable probability of failure. Preparing such a model manually takes days and does not preserve the link between an extracted value and its location in the original document.",
+    "summary": "This work addresses the input to architecture synthesis: converting unstructured technical requirements into a typed, traceable parameter set. Its distinction is between a value that appears in model output and a value supported by the source document. The study also measures missing requirements, making incomplete specifications visible before optimization begins.",
+    "contributions": [
+      "Defines a 37-parameter registry with explicit missing, verified and derived requirement states.",
+      "Combines typed LLM extraction with deterministic quotation checking and specification-completeness measurement."
+    ],
+    "limitations": [
+      "The reported comparison uses a five-package tuning sample, not an independently annotated test set.",
+      "Zero unsupported quotations does not establish extraction accuracy; expert-reference evaluation remains future work."
+    ],
+    "topics": [
+      "requirements"
+    ],
+    "citation_note": null,
+    "abstract_kind": "author_overview_no_source_abstract",
+    "files": [
+      {
+        "file": "media/papers/source-31-ru.pdf",
+        "language": "ru",
+        "label": "Russian author manuscript",
+        "license": "Shared by the author; see publication-specific rights",
+        "sha256": "b999015dbdd87c8acfc09b11a88658f14715b5c783ae2e8d703db89b04b4f786",
+        "download_name": "paper.pdf"
+      }
+    ]
+  },
+  {
+    "id": "2026-digital-twin-architecture-verification",
+    "source_ids": [
+      33
+    ],
+    "title": "Digital Twin-Based Verification of Hardware Architecture Selection for an Industrial Process Control System in a Chemical Process Plant",
+    "title_kind": "official",
+    "authors": [
+      "Ruslan Zakirzyanov"
+    ],
+    "year": 2026,
+    "type": "conference",
+    "venue": "Mathematical Methods in Technologies and Engineering (MMTT-39)",
+    "volume": null,
+    "issue": "4",
+    "pages": null,
+    "doi": null,
+    "original_url": "https://cloud.mail.ru/public/Jtyf/1nUkQ3y2q/%D0%96%D1%83%D1%80%D0%BD%D0%B0%D0%BB%20%D0%9C%D0%9C%D0%A2%D0%A2/2026/%D0%96%D1%83%D1%80%D0%BD%D0%B0%D0%BB%20%E2%84%964/%D0%96%D1%83%D1%80%D0%BD%D0%B0%D0%BB%20%D0%9C%D0%9C%D0%A2%D0%A2%202026%20%E2%84%96%204%20v4%D0%B0.pdf",
+    "publication_status": "published",
+    "release": true,
+    "language": "ru",
+    "abstract": "This article addresses the problem of selecting an optimal hardware architecture for a distributed industrial process control system in large chemical plants under conditions of incomplete information about the controlled process. A method for the verification and comparison of alternative control system architectures based on the construction of a digital twin of the process is proposed. As a case study, a model of an absorption unit in a sulfuric acid production plant is developed. The selected hardware architecture is represented in the model as a communication channel between the process and the controller. A set of metrics for the comparative evaluation of control system architectures and the selection of the most suitable option is proposed.",
+    "summary": "An early dynamic-verification paper comparing centralized and distributed configurations on a chemical-process model. It shows why the same communication delay matters differently for fast and slow loops. The contribution provides a quantitative connection between hardware decisions and process response, forming a precursor to the later journal comparison of manual and synthesized architectures.",
+    "contributions": [
+      "Represents architecture-induced communication behavior in a chemical-process dynamic model.",
+      "Compares centralized and distributed configurations through loop-level transient and error metrics."
+    ],
+    "limitations": [
+      "The reported results concern one absorption-unit model and selected architecture configurations.",
+      "Performance depends on the modeled delays, losses and controller assumptions."
+    ],
+    "topics": [
+      "verification"
+    ],
+    "citation_note": null,
+    "abstract_kind": "original_english",
+    "files": [
+      {
+        "file": "media/papers/source-33-ru.pdf",
+        "language": "ru",
+        "label": "Russian author manuscript",
+        "license": "Shared by the author; see publication-specific rights",
+        "sha256": "3d6613aac2027db6f2ef1474879606af0b88a6c5dba008d155f252e2347d0ead",
+        "download_name": "paper.pdf"
+      }
+    ]
+  },
+  {
+    "id": "2025-architecture-synthesis-formulation",
+    "source_ids": [
+      9
+    ],
+    "title": "On the Issue of the Problem of Synthesis the Optimal Architecture of the Automated Process Control System Software and Hardware Complex",
+    "title_kind": "official",
+    "authors": [
+      "Ruslan M. Zakirzyanov"
+    ],
+    "year": 2025,
+    "type": "conference",
+    "venue": "SAEC 2025",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "original_url": null,
+    "publication_status": "manuscript",
+    "release": true,
+    "language": "ru",
+    "abstract": "The article describes the task of synthesizing the optimal architecture of the software and hardware complex of an automated process control system for large industrial facilities. A formal description of the task is given, criteria are defined, and limitations caused by the technical features of mass-produced system components are highlighted. Methods for solving the problem are proposed, and directions for further research are determined.",
+    "summary": "An early formulation of the architecture-synthesis problem. The emphasis is on turning an engineering selection task into explicit variables, costs and constraints, so later search algorithms can be compared on the same basis. The supplied manuscript provides conceptual and mathematical development for industrial control design.",
+    "contributions": [
+      "Defines architecture selection in terms of device resources and control-loop requirements.",
+      "Connects total cost minimization with timing, capacity, memory and reliability bounds."
+    ],
+    "limitations": [
+      "The formulation uses simplified device and reliability assumptions; detailed process dynamics require separate assessment."
+    ],
+    "topics": [
+      "optimization"
+    ],
+    "citation_note": "Author manuscript. The conference name and year identify the associated event; final publication details are pending. Cite the published version when its bibliographic record becomes available.",
+    "abstract_kind": "original_english",
+    "files": [
+      {
+        "file": "media/papers/source-9-ru.pdf",
+        "language": "ru",
+        "label": "Author manuscript",
+        "license": "Author-hosted manuscript; no open reuse license asserted",
+        "sha256": "85c181b5781d70f5c6704d101d41ab5aa281949e0c8ce4b2a16f52cadab3f2e6",
+        "download_name": "paper.pdf"
+      }
+    ]
+  },
+  {
+    "id": "2025-ant-colony-distributed-design",
+    "source_ids": [
+      10
+    ],
+    "title": "Application of a Modified Ant Colony Algorithm to Optimize the Structure of a Distributed Process Control System",
+    "title_kind": "translated",
+    "authors": [
+      "Ruslan Zakirzyanov"
+    ],
+    "year": 2025,
+    "type": "abstract",
+    "venue": "SCP 2025",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "original_url": null,
+    "publication_status": "manuscript",
+    "release": true,
+    "language": "ru",
+    "abstract": "Modern automated process control systems are generally built on software and hardware complexes. The components of these complexes are mass-produced, so the properties and functionality of the resulting control systems are determined by the structure of the hardware complex. The task of constructing an optimal structure is mainly solved empirically, based on the designer's experience. This work considers the use of a metaheuristic algorithm to solve the optimization problem.",
+    "summary": "A compact account of the move from a device hierarchy to ant colony search. It outlines the inputs required by the method and makes the approximate nature of the result explicit. The contribution is useful as a short introduction to the model, while detailed algorithm comparisons and reproducible experimental information are outside this brief text.",
+    "contributions": [
+      "Describes devices and control loops in a common tree-based optimization model.",
+      "Combines ant colony search with local refinement for approximate cost minimization."
+    ],
+    "limitations": [
+      "The short text gives limited experimental detail and does not provide an optimality certificate."
+    ],
+    "topics": [
+      "optimization"
+    ],
+    "citation_note": "Author manuscript. The conference name and year identify the associated event; final publication details are pending. Cite the published version when its bibliographic record becomes available.",
+    "abstract_kind": "author_overview_no_source_abstract",
+    "files": [
+      {
+        "file": "media/papers/source-10-ru.pdf",
+        "language": "ru",
+        "label": "Russian author manuscript",
+        "license": "Shared by the author; see publication-specific rights",
+        "sha256": "83c82c90c33ac80750ef7f0ce46cfd5f4756916798f1e65b8d544d229750127d",
+        "download_name": "paper.pdf"
+      }
+    ]
+  },
+  {
+    "id": "2025-optimization-method-comparison",
+    "source_ids": [
+      11
+    ],
+    "title": "Comparison of Methods for Optimizing the Structure of a Distributed Automated Process Control System",
+    "title_kind": "translated",
+    "authors": [
+      "Ruslan Zakirzyanov"
+    ],
+    "year": 2025,
+    "type": "abstract",
+    "venue": "AiK 2025",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "original_url": null,
+    "publication_status": "manuscript",
+    "release": true,
+    "language": "ru",
+    "abstract": "Methods for solving the problem of optimizing the structure of a distributed process control system for a large industrial facility are described. Exact methods, approximate methods, and methods based on machine learning are considered. The effectiveness of the optimization algorithms is compared using established evaluation methods.",
+    "summary": "A short comparison of algorithm families for the same constrained architecture problem. It broadens the research beyond a single metaheuristic to exact methods and reinforcement learning. Because the supplied text summarizes outcomes without detailed benchmark results, its claims should be read as findings of the reported examples rather than a general ranking of algorithms.",
+    "contributions": [
+      "Frames a comparison spanning exact methods, metaheuristics and learning-based approaches.",
+      "Identifies convergence, runtime and solution deviation as evaluation dimensions."
+    ],
+    "limitations": [
+      "The short manuscript does not include detailed numerical results or a full comparison protocol."
+    ],
+    "topics": [
+      "optimization"
+    ],
+    "citation_note": "Author manuscript. The conference name and year identify the associated event; final publication details are pending. Cite the published version when its bibliographic record becomes available.",
+    "abstract_kind": "translated_from_russian",
+    "files": [
+      {
+        "file": "media/papers/source-11-ru.pdf",
+        "language": "ru",
+        "label": "Author manuscript",
+        "license": "Author-hosted manuscript; no open reuse license asserted",
+        "sha256": "b793095cb3d919c9d9d1498c5612758cb95940281c8829790ecf7fd01a49794f",
+        "download_name": "paper.pdf"
+      }
+    ]
+  },
+  {
+    "id": "2026-boosting-device-selection",
+    "source_ids": [
+      22
+    ],
+    "title": "Boosting-Based Device Selection for Synthesizing the Hardware Architecture of Automated Process Control Systems",
+    "title_kind": "official",
+    "authors": [
+      "Ruslan M. Zakirzyanov"
+    ],
+    "year": 2026,
+    "type": "abstract",
+    "venue": "ICCT 2026",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "original_url": "https://www.icct2026astrakhan.com/",
+    "publication_status": "manuscript",
+    "release": true,
+    "language": "en",
+    "abstract": "Automated process control systems (APCS) have a hierarchical tree-like hardware architecture and are built from off-the-shelf components of a distributed control system. Their structural optimization is a constrained combinatorial problem in which the choice of the next device type at each construction step largely determines the quality of the obtained solution. A learning-augmented approach is proposed: a gradient boosting model is trained on intermediate states extracted from elite solutions of a previously developed hybrid synthesis algorithm and then guides device selection during the construction of the hierarchical structure. The model is integrated softly, supplying selection probabilities that replace the pheromone component of the ant colony optimization rule. A computational experiment on instances of 100 to 800 signals compares random selection, the baseline ant colony optimization and the boosting-guided variant by feasibility, solution cost and its variability. On large-scale instances the boosting-guided variant yields significantly lower mean cost and far more stable solutions, with the advantage growing with problem size.",
+    "summary": "A compact study of reusing optimization experience through gradient boosting. It distinguishes average solution quality from the best individual run and reports the cost of querying a model at every construction step. This makes the work relevant to the practical tradeoff between more consistent device choices and the computation required to obtain them.",
+    "contributions": [
+      "Builds device-selection training examples from intermediate states of elite architecture solutions.",
+      "Integrates boosting probabilities into the stochastic constructor and compares cost, feasibility and variability."
+    ],
+    "limitations": [
+      "Learned guidance increases construction time; the reported 400-signal case takes 401.8 s versus 24.0 s for ACO.",
+      "The baseline can find a lower individual cost, and industrial verification is left for further work."
+    ],
+    "topics": [
+      "optimization"
+    ],
+    "citation_note": "Author manuscript. The conference name and year identify the associated event; final publication details are pending. Cite the published version when its bibliographic record becomes available.",
+    "abstract_kind": "original_english",
+    "files": [
+      {
+        "file": "media/papers/source-22-en.pdf",
+        "language": "en",
+        "label": "Author manuscript",
+        "license": "Author-hosted manuscript; no open reuse license asserted",
+        "sha256": "0892c903ae10428c661e3032a299cd06b46914e64d988b5c6027682837ef0a72",
+        "download_name": "paper.pdf"
+      }
+    ],
+    "source_link_label": "Conference information",
+    "source_url_kind": "conference"
+  },
+  {
+    "id": "2026-learned-prior-constructive-synthesis",
+    "source_ids": [
+      32
+    ],
+    "title": "Constructive Synthesis of the Hardware Architecture of a Distributed Process Control System Using a Learned Prior",
+    "title_kind": "translated",
+    "authors": [
+      "Ruslan M. Zakirzyanov"
+    ],
+    "year": 2026,
+    "type": "conference",
+    "venue": "KAPP 2026",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "original_url": "https://capp.bmstu.ru/capp/",
+    "publication_status": "manuscript",
+    "release": true,
+    "language": "ru",
+    "abstract": "The problem of automated synthesis of the hardware structure of a distributed automated process control system from mass-produced components is considered, subject to constraints on compatibility, channel counts, equipment placement, processing speed, and reliability. An approach is proposed that combines constructive metaheuristic search with a generative model trained on previously obtained design solutions. The learned distribution guides device selection, while the constructor ensures compliance with local constraints. Computational experiments on problems of different sizes, including real industrial projects, show a substantial increase in the proportion of feasible constructions. It is established that combining combinatorial optimization methods with machine learning is particularly effective in synthesizing large hierarchical control-system structures.",
+    "summary": "A study of learned guidance whose main result is improved feasibility rather than universal cost superiority. The shared constructor separates the role of constraint enforcement from the role of the learned prior. Equal-time experiments are particularly useful: they show how a large advantage per construction can shrink once the extra inference time is included.",
+    "contributions": [
+      "Places ant colony and learned autoregressive policies over a shared feasible-action constructor.",
+      "Separates equal-construction and equal-time evaluation, including tests outside the training region."
+    ],
+    "limitations": [
+      "The equal-time cost difference is not statistically significant across the seven tested instances.",
+      "The learned policy is more computationally expensive and does not improve every out-of-distribution setting."
+    ],
+    "topics": [
+      "optimization"
+    ],
+    "citation_note": "Author manuscript. The conference name and year identify the associated event; final publication details are pending. Cite the published version when its bibliographic record becomes available.",
+    "abstract_kind": "translated_from_russian",
+    "files": [
+      {
+        "file": "media/papers/source-32-ru.pdf",
+        "language": "ru",
+        "label": "Author manuscript",
+        "license": "Author-hosted manuscript; no open reuse license asserted",
+        "sha256": "50f412b31d1b24dc8214818a702c6333273eb8d687e2eeefb9c764fb92366068",
+        "download_name": "paper.pdf"
+      }
+    ],
+    "source_link_label": "Conference information",
+    "source_url_kind": "conference"
+  },
+  {
+    "id": "2026-control-loop-criticality",
+    "source_ids": [
+      34
+    ],
+    "title": "A Method for Selecting Control Loops for Verification of a Distributed Control System Structure by Stability Margin",
+    "title_kind": "official",
+    "authors": [
+      "Ruslan M. Zakirzyanov"
+    ],
+    "year": 2026,
+    "type": "abstract",
+    "venue": "Reshetnev Readings 2026",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "original_url": "https://mai.ru/science/events/date/detail.php?ID=188768",
+    "publication_status": "manuscript",
+    "release": true,
+    "language": "ru",
+    "abstract": "The paper proposes a method for selecting industrial process control loops for verification using a criticality indicator based on the delay stability margin. It can be applied to various process control systems, including those used in the aerospace industry.",
+    "summary": "A targeted verification method for projects with many loops and incomplete process models. It asks which loops deserve detailed analysis first, using their delay margin relative to the delay imposed by the hardware. The example reduces the detailed verification set from four loops to one, while keeping the result explicitly a preliminary screening decision.",
+    "contributions": [
+      "Defines a loop-criticality indicator using uncertain process dynamics and architecture-induced delay.",
+      "Demonstrates selection of one critical loop from four in an absorption-unit example."
+    ],
+    "limitations": [
+      "The indicator is a preliminary criterion based on typical interval models, not a replacement for detailed verification."
+    ],
+    "topics": [
+      "verification"
+    ],
+    "citation_note": "Author manuscript. The conference name and year identify the associated event; final publication details are pending. Cite the published version when its bibliographic record becomes available.",
+    "abstract_kind": "original_english",
+    "files": [
+      {
+        "file": "media/papers/source-34-ru.pdf",
+        "language": "ru",
+        "label": "Author manuscript",
+        "license": "Author-hosted manuscript; no open reuse license asserted",
+        "sha256": "8f936dfdd6961262a18aea9bf95770fdad16ec4be577852271c6086fda4c357a",
+        "download_name": "paper.pdf"
+      }
+    ],
+    "source_link_label": "Conference information",
+    "source_url_kind": "conference"
+  },
+  {
+    "id": "2026-interval-robust-verification",
+    "source_ids": [
+      35
+    ],
+    "title": "Robust Verification of Critical Loops in a Distributed Process Control System Using Interval Models with Network Delays and Periodic Polling",
+    "title_kind": "translated",
+    "authors": [
+      "Ruslan Zakirzyanov"
+    ],
+    "year": 2026,
+    "type": "conference",
+    "venue": "Electronic Devices and Control Systems (ESiSU 2026)",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "original_url": "https://tusur.ru/ru/nauka-i-innovatsii/nauchnye-meropriyatiya-tusura/nauchno-prakticheskaya-konferentsiya-elektronnye-sredstva-i-sistemy-upravleniya#arhiv",
+    "publication_status": "manuscript",
+    "release": true,
+    "language": "ru",
+    "abstract": "The problem of checking the dynamic admissibility of the structure of the software and hardware complex of a distributed automated process control system is considered at an early design stage, when an exact model of the technological process is unavailable. Critical control loops are described by interval models, and the critical total loop delay is calculated as the minimum over the vertices of the interval box. Periodic polling and packet losses are represented by an equivalent delay of the structure, and alternative structures are compared by their delay margin. The results of a computational experiment for an absorption unit in sulfuric acid production are presented. Accounting for interval uncertainty is shown to change the verdict for one of the four structures considered.",
+    "summary": "A verification study that makes model uncertainty explicit. It compares architecture delay with a conservative delay margin for selected process loops, then demonstrates how a nominally acceptable design can fail the interval-model check. The result is a more demanding early assessment, while its scope remains the modeled loops and packet-loss assumptions.",
+    "contributions": [
+      "Combines interval process models with equivalent delay from polling and packet loss.",
+      "Compares four architectures and quantifies how uncertainty changes a feasibility verdict."
+    ],
+    "limitations": [
+      "The experiment uses three loops of one absorption unit with specified uncertainty intervals.",
+      "Correlated packet losses and coupled-loop interval models are identified as further work."
+    ],
+    "topics": [
+      "verification"
+    ],
+    "citation_note": "Author manuscript associated with ESiSU 2026. The organizer schedules publication of the proceedings for the first quarter of 2027; final publication details are pending.",
+    "abstract_kind": "translated_from_russian",
+    "files": [
+      {
+        "file": "media/papers/source-35-ru.pdf",
+        "language": "ru",
+        "label": "Russian author manuscript",
+        "license": "Shared by the author; see publication-specific rights",
+        "sha256": "f1a0e250dd46582a83dd503bd784fbc1ffbc2f11c663f894313a2dcfb2af5dca",
+        "download_name": "paper.pdf"
+      }
+    ],
+    "source_link_label": "Conference and proceedings information",
+    "source_url_kind": "conference"
+  }
+]

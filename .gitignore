@@ -1,0 +1,7 @@
+dist/
+__pycache__/
+*.pyc
+.venv/
+review/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,129 @@
+{
+  "reviewed_on": "2026-12-05",
+  "groups": [
+    {
+      "id": "requirements",
+      "title": "Requirements and formal models",
+      "description": "Methods for connecting natural-language engineering documents to explicit, traceable specifications.",
+      "researchers": [
+        {
+          "name": "Alessio Ferrari",
+          "url": "https://www.isti.cnr.it/en/about/people-detail/137/Alessio_Ferrari",
+          "description": "Natural-language processing and LLMs for requirements engineering, with formal modeling and verification supporting the transition from documents to explicit specifications.",
+          "resources": [{"label": "Formal requirements engineering and large language models: A two-way roadmap", "url": "https://doi.org/10.1016/j.infsof.2025.107697"}]
+        },
+        {
+          "name": "Andreas Vogelsang",
+          "url": "https://sse.uni-due.de/ueber-uns/team/andreas-vogelsang",
+          "description": "AI-assisted requirements engineering, model-based systems engineering and human-LLM collaboration for specifying and reviewing requirements.",
+          "resources": []
+        }
+      ]
+    },
+    {
+      "id": "design-automation",
+      "title": "System architecture and design automation",
+      "description": "Representing design alternatives, configuring compatible components and connecting system models to engineering workflows.",
+      "researchers": [
+        {
+          "name": "Mark Sh. Levin",
+          "url": "https://orcid.org/0000-0002-2141-315X",
+          "description": "Combinatorial synthesis, hierarchical morphological design and modular-system configuration, including component compatibility and multistage design.",
+          "resources": [{"label": "Towards Multistage Design of Modular Systems", "url": "https://arxiv.org/abs/1306.4635"}]
+        },
+        {
+          "name": "Jasper Bussemaker",
+          "url": "https://github.com/jbussemaker",
+          "description": "Function-based architecture modeling, hierarchical design spaces, and evolutionary and surrogate-based optimization of system architectures.",
+          "resources": [{"label": "System Architecture Optimization: doctoral thesis", "url": "https://elib.dlr.de/215128/"}]
+        },
+        {
+          "name": "Gianfranco La Rocca",
+          "url": "https://www.tudelft.nl/en/staff/g.larocca/",
+          "description": "Knowledge-based engineering and design automation connecting engineering knowledge, model-based systems engineering and multidisciplinary design workflows.",
+          "resources": []
+        },
+        {
+          "name": "Joaquim R. R. A. Martins",
+          "url": "https://name.engin.umich.edu/people/martins-joaquim-r-r-a/",
+          "description": "Multidisciplinary design optimization, coupled engineering simulations and scalable methods for optimizing complex engineering systems.",
+          "resources": []
+        },
+        {
+          "name": "Alberto Sangiovanni-Vincentelli",
+          "url": "https://vcresearch.berkeley.edu/faculty/alberto-sangiovanni-vincentelli",
+          "description": "Formal modeling, verification and synthesis of complex cyber-physical systems, with an emphasis on design methodologies and automation.",
+          "resources": []
+        }
+      ]
+    },
+    {
+      "id": "optimization",
+      "title": "Optimization and metaheuristics",
+      "description": "Methods for searching constrained design spaces, balancing objectives and evaluating computational performance.",
+      "researchers": [
+        {
+          "name": "Paul Saves",
+          "url": "https://paul-saves.github.io/",
+          "description": "Surrogate modeling and Bayesian optimization for mixed-variable and hierarchical engineering design spaces, including development of the Surrogate Modeling Toolbox.",
+          "resources": [{"label": "Surrogate modeling software", "url": "https://paul-saves.github.io/software/"}]
+        },
+        {
+          "name": "Marco Dorigo",
+          "url": "https://iridia.ulb.ac.be/~mdorigo/HomePageDorigo/",
+          "description": "Ant colony optimization and swarm intelligence, with methods for constructing solutions to combinatorial optimization problems.",
+          "resources": []
+        },
+        {
+          "name": "Thomas Stützle",
+          "url": "https://iridia.ulb.ac.be/~stuetzle/",
+          "description": "Stochastic local search, ant colony optimization and automatic algorithm configuration, including methods for tuning and comparing optimizers.",
+          "resources": []
+        },
+        {
+          "name": "Kalyanmoy Deb",
+          "url": "https://online.egr.msu.edu/faculty/kalyanmoy-deb/",
+          "description": "Evolutionary multi-objective optimization, constrained and mixed-variable search, and computational methods for engineering design trade-offs.",
+          "resources": []
+        },
+        {
+          "name": "Nikolaus Hansen",
+          "url": "https://www.cmap.polytechnique.fr/~nikolaus.hansen/",
+          "description": "CMA-ES, randomized continuous optimization and systematic black-box benchmarking, particularly relevant to tuning numerical design and algorithm parameters.",
+          "resources": []
+        }
+      ]
+    },
+    {
+      "id": "industrial-control",
+      "title": "Industrial automation and control",
+      "description": "Connecting engineering specifications, automation architectures, physical behavior and verification.",
+      "researchers": [
+        {
+          "name": "Birgit Vogel-Heuser",
+          "url": "https://www.professoren.tum.de/en/vogel-heuser-birgit",
+          "description": "Model-based systems and software engineering, distributed embedded systems and evolvable automation architectures for production plants.",
+          "resources": [{"label": "LLM-Assisted Collaborative Change Specification of Industrial Control Software", "url": "https://portal.fis.tum.de/de/publications/llm-assisted-collaborative-change-specification-of-industrial-con/"}]
+        },
+        {
+          "name": "Alexander Fay",
+          "url": "https://www.aut.ruhr-uni-bochum.de/aut/team/fay.html.de",
+          "description": "Engineering of distributed automation systems and analysis of control specifications, including GRAFCET-based design and verification.",
+          "resources": [{"label": "Research projects", "url": "https://gepris.dfg.de/person/51114682"}]
+        },
+        {
+          "name": "Edward A. Lee",
+          "url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/lee.html",
+          "description": "Models of computation and deterministic design methods connecting physical dynamics, software and communication networks.",
+          "resources": []
+        },
+        {
+          "name": "Paulo Tabuada",
+          "url": "https://www.seas.ucla.edu/~tabuada/",
+          "description": "Control synthesis and cyber-physical systems, with connections between mathematical system models, robustness and learning.",
+          "resources": []
+        }
+      ]
+    }
+  ]
+}
