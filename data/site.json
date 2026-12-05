@@ -10,6 +10,7 @@
   "profiles": [
     {"name": "ORCID", "url": "https://orcid.org/0009-0001-7665-4858", "description": "Researcher identifier"},
     {"name": "Google Scholar", "url": "https://scholar.google.com/citations?user=AhZ9coAAAAAJ", "description": "Publications and citations"},
+    {"name": "ResearchGate", "url": "https://www.researchgate.net/profile/Ruslan-Zakirzyanov", "description": "Research profile and publications"},
     {"name": "arXiv", "url": "https://arxiv.org/a/zakirzyanov_r_1.html", "description": "Author manuscripts and preprints"},
     {"name": "Scopus", "url": "https://www.scopus.com/authid/detail.uri?authorId=60140314700", "description": "Author ID 60140314700"},
     {"name": "Web of Science", "url": "https://www.webofscience.com/wos/author/record/PFR-5278-2026", "description": "ResearcherID PFR-5278-2026"},
