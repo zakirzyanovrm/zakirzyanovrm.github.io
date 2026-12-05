@@ -219,7 +219,7 @@ def shell(title, description, body, path='', active='', p=None):
 <link rel="stylesheet" href="{local('assets/styles.css')}"><script src="{local('assets/site.js')}" defer></script>
 <script type="application/ld+json">{jsonld}</script></head><body>
 <a class="skip-link" href="#main">Skip to content</a>
-<header class="site-header"><div class="container header-inner"><a class="brand" href="{local()}"><span class="monogram" aria-hidden="true">RZ</span><span>{e(CONFIG['name'])}<small>Industrial automation research</small></span></a><nav class="nav" aria-label="Main navigation">{nav}</nav></div></header>
+<header class="site-header"><div class="container header-inner"><a class="brand" href="{local()}"><img class="author-photo" src="{local('assets/ruslan-zakirzyanov.jpg')}" alt="" width="48" height="48" decoding="async"><span>{e(CONFIG['name'])}<small>Industrial automation research</small></span></a><nav class="nav" aria-label="Main navigation">{nav}</nav></div></header>
 <main id="main">{body}</main>
 <footer class="site-footer"><div class="container"><div class="footer-top"><div><div class="footer-name">{e(CONFIG['name'])}</div><p>Automated engineering of industrial process control systems.</p></div><div class="footer-links"><a href="{local('research/')}">Research</a><a href="{local('publications/')}">Publications</a><a href="{local('about/')}">About &amp; profiles</a></div></div><div class="footer-bottom"><span>Research articles retain their respective copyrights and licenses.</span><a href="{local('rights/')}">Versions &amp; reuse</a></div></div></footer>
 </body></html>'''
