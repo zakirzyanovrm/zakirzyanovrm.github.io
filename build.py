@@ -41,6 +41,32 @@ def local(path=''):
     return prefix + '/' + path.lstrip('/')
 
 
+def analytics_id():
+    value = CONFIG.get('analytics', {}).get('google_measurement_id', '')
+    if not isinstance(value, str) or (value and not re.fullmatch(r'G-[A-Z0-9]+', value)):
+        raise ValueError('analytics.google_measurement_id must be empty or a GA4 ID such as G-XXXXXXXXXX.')
+    return value if PRODUCTION else ''
+
+
+def analytics_script():
+    measurement_id = analytics_id()
+    if not measurement_id:
+        return ''
+    origin = urlsplit(CONFIG['site_url'])
+    return (f'<script src="{local("assets/analytics.js")}" defer '
+            f'data-measurement-id="{e(measurement_id)}" '
+            f'data-site-origin="{e(origin.scheme + "://" + origin.netloc)}"></script>')
+
+
+def analytics_controls():
+    if not analytics_id():
+        return ''
+    return f'''<section class="analytics-consent" id="analytics-consent" aria-labelledby="analytics-consent-title" hidden>
+<div class="container"><h2 id="analytics-consent-title">Help improve this research website</h2>
+<p>With your permission, Google Analytics uses cookies to measure visits and interactions such as PDF download clicks. You can use the whole site without analytics and change your choice using Analytics preferences in the footer. <a href="{local('rights/')}#website-privacy">Privacy details</a>.</p>
+<div class="actions"><button class="button secondary" type="button" data-analytics-choice="denied">Decline analytics</button><button class="button secondary" type="button" data-analytics-choice="granted">Allow analytics</button><button class="text-button" type="button" data-analytics-close hidden>Keep current choice</button></div></div></section>'''
+
+
 def external(target, label, cls=''):
     if not target:
         return ''
@@ -217,11 +243,13 @@ def shell(title, description, body, path='', active='', p=None):
 {metadata(p) if p else ''}
 <link rel="icon" type="image/svg+xml" href="{local('assets/favicon.svg')}">
 <link rel="stylesheet" href="{local('assets/styles.css')}"><script src="{local('assets/site.js')}" defer></script>
+{analytics_script()}
 <script type="application/ld+json">{jsonld}</script></head><body>
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header"><div class="container header-inner"><a class="brand" href="{local()}"><img class="author-photo" src="{local('assets/ruslan-zakirzyanov.jpg')}" alt="" width="48" height="48" decoding="async"><span>{e(CONFIG['name'])}<small>Industrial automation research</small></span></a><nav class="nav" aria-label="Main navigation">{nav}</nav></div></header>
 <main id="main">{body}</main>
-<footer class="site-footer"><div class="container"><div class="footer-top"><div><div class="footer-name">{e(CONFIG['name'])}</div><p>Automated engineering of industrial process control systems.</p></div><div class="footer-links"><a href="{local('research/')}">Research</a><a href="{local('publications/')}">Publications</a><a href="{local('about/')}">About &amp; profiles</a></div></div><div class="footer-bottom"><span>Research articles retain their respective copyrights and licenses.</span><a href="{local('rights/')}">Versions &amp; reuse</a></div></div></footer>
+<footer class="site-footer"><div class="container"><div class="footer-top"><div><div class="footer-name">{e(CONFIG['name'])}</div><p>Automated engineering of industrial process control systems.</p></div><div class="footer-links"><a href="{local('research/')}">Research</a><a href="{local('publications/')}">Publications</a><a href="{local('about/')}">About &amp; profiles</a></div></div><div class="footer-bottom"><span>Research articles retain their respective copyrights and licenses.</span><a href="{local('rights/')}">Versions &amp; reuse</a>{'<button class="text-button analytics-preferences" type="button" data-analytics-preferences hidden>Analytics preferences</button>' if analytics_id() else ''}</div></div></footer>
+{analytics_controls()}
 </body></html>'''
 
 
@@ -410,6 +438,11 @@ def about():
 
 def rights():
     body = '''<header class="page-head"><div class="container"><span class="eyebrow">Publication archive</span><h1>Versions &amp; reuse</h1><p class="lead">Each publication has its own bibliographic identity, document version and reuse conditions.</p></div></header><div class="container"><div class="legal-content"><h2>Which version am I reading?</h2><p>A published version is the publisher's version of record. An accepted manuscript is the author's text incorporating peer-review changes before publisher processing. An author's English translation is a translation of the identified original; it is not automatically an accepted manuscript or a separate publication.</p><p>The version and language are stated beside each hosted download. If a hosted copy is unavailable, the publication page links to an original record or an existing author manuscript where available.</p><h2>Citing a publication</h2><p>Use the citation supplied on the publication page and check that it corresponds to the result you are referencing. Russian and English proceedings can have different titles, page numbers and identifiers. Related editions are identified separately where this distinction applies.</p><h2>Copyright and licenses</h2><p>Research articles retain the copyright and license of their respective authors or publishers. A license applying to one article does not apply to the entire archive. Creative Commons downloads include the applicable license link and attribution. IEEE author manuscripts retain the IEEE copyright notice and a link to the original publication.</p><p>Any permission to read a document should not be interpreted as permission for unrestricted redistribution, adaptation or commercial reuse. Consult the license or publisher policy linked from the individual record.</p><h2>Website privacy</h2><p>This website uses no analytics scripts, advertising trackers or tracking cookies. Publication search and filters run in your browser. External scholarly profiles and publishers apply their own privacy policies; hosting is provided by GitHub Pages.</p></div></div>'''
+    privacy_heading = '<h2>Website privacy</h2>'
+    body = body.replace(privacy_heading, '<h2 id="website-privacy">Website privacy</h2>')
+    if analytics_id():
+        body = body.replace('This website uses no analytics scripts, advertising trackers or tracking cookies.',
+                            'With your permission, this website uses Google Analytics 4 to measure page views, visits, traffic sources and interactions such as clicks on PDF downloads. Google receives usage and device information and may store analytics cookies in your browser. The Google tag loads only after you allow analytics. Advertising storage, advertising user data, advertising personalization and Google signals are disabled by this website. Your consent choice is stored locally in your browser. You can decline analytics or withdraw consent using Analytics preferences in the footer; this stops further collection and removes this site\'s Google Analytics cookies. Withdrawal does not delete data already sent to Google. See <a href="https://policies.google.com/privacy">Google\'s privacy policy</a>.')
     write('rights/index.html', shell('Versions and reuse', 'Document versions, citations, article licenses and privacy information for the publication archive.', body, 'rights/'))
 
 
@@ -420,6 +453,7 @@ def main():
     parser.add_argument('--base-url', help='Override the canonical URL; normally set in data/site.json.')
     args = parser.parse_args()
     PRODUCTION = args.production
+    analytics_id()  # Reject invalid configuration before replacing the output directory.
     if args.base_url:
         BASE = args.base_url.rstrip('/')
     if urlsplit(BASE).scheme not in ('http', 'https') or not urlsplit(BASE).netloc:
@@ -459,7 +493,7 @@ def main():
     held_count = len(json.loads(held_path.read_text(encoding='utf-8'))) if held_path.exists() else len(ALL_PAPERS) - len(PAPERS)
     report = {'mode': 'production' if PRODUCTION else 'preview', 'base_url': BASE, 'publications': len(PAPERS),
               'pages': len(pages), 'hosted_pdfs': sum(len(p.get('files', [])) for p in PAPERS),
-              'withheld_records': held_count}
+              'withheld_records': held_count, 'google_analytics_enabled': bool(analytics_id())}
     (ROOT / 'review').mkdir(exist_ok=True)
     (ROOT / 'review/build-report.json').write_text(json.dumps(report, indent=2)+'\n', encoding='utf-8')
     print(json.dumps(report, indent=2))

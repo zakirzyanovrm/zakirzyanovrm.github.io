@@ -32,6 +32,7 @@ class Page(HTMLParser):
         self.script = False
         self.script_type = ''
         self.script_text = ''
+        self.scripts = []
         self.structured = []
         self.visible = []
         self.feed(path.read_text(encoding='utf-8'))
@@ -56,6 +57,7 @@ class Page(HTMLParser):
             if a.get(attribute):
                 self.links.append(a[attribute])
         if tag == 'script':
+            self.scripts.append(a)
             self.script = True
             self.script_type = a.get('type', '')
             self.script_text = ''
@@ -115,6 +117,8 @@ def main():
     fail(bool(released), 'No released publications.')
     fail(len(pages) == len(released)+7, 'Unexpected number of HTML pages.')
     titles = []
+    measurement_id = CONFIG.get('analytics', {}).get('google_measurement_id', '')
+    analytics_enabled = REPORT['mode'] == 'production' and bool(measurement_id)
     for path, page in pages.items():
         fail(page.language == 'en', f'{path}: wrong document language')
         fail(page.h1 == 1, f'{path}: expected one h1, got {page.h1}')
@@ -125,6 +129,15 @@ def main():
         expected_robots = 'index,follow' if REPORT['mode'] == 'production' else 'noindex,nofollow'
         fail(page.meta.get('robots') == [expected_robots], f'{path}: indexing mode is wrong')
         fail(bool(page.structured), f'{path}: missing JSON-LD')
+        analytics_scripts = [s for s in page.scripts if s.get('src', '').endswith('/assets/analytics.js')]
+        fail(len(analytics_scripts) == int(analytics_enabled), f'{path}: incorrect analytics mode')
+        fail(not any('googletagmanager.com' in s.get('src', '') for s in page.scripts), f'{path}: Google tag bypasses visitor consent')
+        fail(('analytics-consent' in page.ids) == analytics_enabled, f'{path}: incorrect analytics consent controls')
+        if analytics_scripts:
+            fail(analytics_scripts[0].get('data-measurement-id') == measurement_id, f'{path}: wrong GA4 measurement ID')
+            configured_url = urlsplit(CONFIG['site_url'])
+            fail(analytics_scripts[0].get('data-site-origin') == configured_url.scheme + '://' + configured_url.netloc,
+                 f'{path}: incorrect production analytics origin')
         visible = ' '.join(page.visible)
         fail(not re.search(r'[\u0400-\u04ff]', visible), f'{path}: non-English Cyrillic text in public page')
         fail(not re.search(r'\b(?:TODO|FIXME|lorem ipsum)\b|XXX-X-XXXX', visible, re.I), f'{path}: unfinished placeholder')

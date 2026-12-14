@@ -1,6 +1,9 @@
 {
   "name": "Ruslan Zakirzyanov",
   "site_url": "https://zakirzyanovrm.github.io",
+  "analytics": {
+    "google_measurement_id": "G-KF8YG0ZPSC"
+  },
   "title": "Automated Engineering of Industrial Process Control Systems",
   "description": "Research towards transforming unstructured RFQs into verified system architectures, bills of materials, and engineering documentation using AI and optimization.",
   "affiliation": "NEXT Engineering LLC",

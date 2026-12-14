@@ -16,7 +16,9 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: '3.13'
-      - name: Build static pages
+      - name: Test analytics configuration
+        run: python -m unittest discover -s tests
+      - name: Build production pages
         run: python build.py --production
       - name: Validate pages and citation exports
         run: python validate.py
