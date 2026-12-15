@@ -1281,13 +1281,13 @@
     ],
     "year": 2026,
     "type": "abstract",
-    "venue": "ICCT 2026",
+    "venue": "Proceedings of the 10th International Scientific Conference on Information, Control, and Communication Technologies (ICCT-2026)",
     "volume": null,
     "issue": null,
-    "pages": null,
+    "pages": "441-443",
     "doi": null,
-    "original_url": "https://www.icct2026astrakhan.com/",
-    "publication_status": "manuscript",
+    "original_url": "https://disk.360.yandex.ru/d/Tz34lmMk0HmMuw",
+    "publication_status": "published",
     "release": true,
     "language": "en",
     "abstract": "Automated process control systems (APCS) have a hierarchical tree-like hardware architecture and are built from off-the-shelf components of a distributed control system. Their structural optimization is a constrained combinatorial problem in which the choice of the next device type at each construction step largely determines the quality of the obtained solution. A learning-augmented approach is proposed: a gradient boosting model is trained on intermediate states extracted from elite solutions of a previously developed hybrid synthesis algorithm and then guides device selection during the construction of the hierarchical structure. The model is integrated softly, supplying selection probabilities that replace the pheromone component of the ant colony optimization rule. A computational experiment on instances of 100 to 800 signals compares random selection, the baseline ant colony optimization and the boosting-guided variant by feasibility, solution cost and its variability. On large-scale instances the boosting-guided variant yields significantly lower mean cost and far more stable solutions, with the advantage growing with problem size.",
@@ -1303,20 +1303,20 @@
     "topics": [
       "optimization"
     ],
-    "citation_note": "Author manuscript. The conference name and year identify the associated event; final publication details are pending. Cite the published version when its bibliographic record becomes available.",
+    "citation_note": "The conference took place in Astrakhan, Russia, from September 28 to October 3, 2026. The V. A. Trapeznikov Institute of Control Sciences, Russian Academy of Sciences, published the proceedings in Moscow (ISBN 978-5-91450-288-8).",
     "abstract_kind": "original_english",
     "files": [
       {
         "file": "media/papers/source-22-en.pdf",
         "language": "en",
-        "label": "Author manuscript",
+        "label": "Author's version",
         "license": "Author-hosted manuscript; no open reuse license asserted",
-        "sha256": "0892c903ae10428c661e3032a299cd06b46914e64d988b5c6027682837ef0a72",
+        "sha256": "46190246333e472117939fa87c6e3cc0478716483f3cbd39256b5708cbc24260",
         "download_name": "paper.pdf"
       }
     ],
-    "source_link_label": "Conference information",
-    "source_url_kind": "conference"
+    "source_link_label": "Conference proceedings",
+    "source_url_kind": "proceedings"
   },
   {
     "id": "2026-learned-prior-constructive-synthesis",
